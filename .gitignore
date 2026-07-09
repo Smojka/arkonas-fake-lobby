@@ -2,6 +2,7 @@
 build/
 *.log
 *.tmp
+.DS_Store
 
 # Local server/runtime files
 plugins/

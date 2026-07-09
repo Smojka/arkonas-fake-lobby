@@ -14,4 +14,4 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "fake-lobby-auth"
+rootProject.name = "arkonas-fake-lobby"
