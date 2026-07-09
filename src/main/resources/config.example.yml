@@ -1,0 +1,45 @@
+database:
+  jdbcUrl: "jdbc:mysql://127.0.0.1:3306/authme?useSSL=false&characterEncoding=utf8"
+  username: "authme"
+  password: "change-me"
+  poolSize: 5
+
+authme:
+  table: "authme"
+  idColumn: "id"
+  usernameColumn: "username"
+  realNameColumn: "realname"
+  passwordColumn: "password"
+  saltColumn: ""
+  ipColumn: "ip"
+  lastLoginColumn: "lastlogin"
+  loggedColumn: "isLogged"
+  passwordHash: "SHA256"
+  pbkdf2Rounds: 10000
+
+limbo:
+  name: "FakeLobbyAuth"
+  targetServer: "lobby"
+  readTimeoutSeconds: 300
+  worldTime: 6000
+  floorBlock: "minecraft:bedrock"
+  spawn:
+    x: 0.5
+    y: 64.0
+    z: 0.5
+    yaw: 0.0
+    pitch: 0.0
+
+discord:
+  enabled: false
+  botToken: "change-me"
+  channelId: "000000000000000000"
+  allowedUserIds: []
+  allowedRoleIds: []
+  approvalTimeoutSeconds: 300
+
+security:
+  protectedPlayers:
+    - "admin"
+  minPasswordLength: 6
+  disconnectOnLogout: false

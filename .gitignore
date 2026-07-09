@@ -1,0 +1,9 @@
+.gradle/
+build/
+*.log
+*.tmp
+
+# Local server/runtime files
+plugins/
+run/
+server/
